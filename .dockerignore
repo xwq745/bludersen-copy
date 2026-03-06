@@ -1,0 +1,9 @@
+.git
+.gitignore
+.vscode
+.dist
+dist
+*.log
+*.tmp
+*.swp
+.DS_Store
